@@ -1,0 +1,8 @@
+experiment,model,language_setting,units,text_units,empty_units,worksheet_words,median_unit_sec,empty_sec,text_coverage_pct,raw_endpoint_overrun_ms
+EXP01,medium,auto,163,145,18,715,2.44,69.68,88.38666666666666,0
+EXP02,medium,en,85,84,1,1058,7.3,0.32,99.94666666666666,140
+EXP03,large-v3,en,106,78,28,1064,4.42,10.42,98.26333333333335,340
+EXP04,medium,en,77,77,0,1068,7.68,0.0,100.0,20
+EXP05,medium,en,70,70,0,1056,7.84,0.0,100.0,1940
+EXP06,medium,en,70,70,0,1058,7.79,0.0,100.0,1940
+EXP07,medium,en,87,80,7,1057,7.24,0.92,99.84666666666668,20

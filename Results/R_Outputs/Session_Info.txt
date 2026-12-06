@@ -1,0 +1,12 @@
+Extracted from page 4 of the locally rendered NEPC contextual ASR development benchmark (not a new execution).
+R 4.5.0 (2025-04-11)
+Platform: aarch64-apple-darwin20
+macOS 26.5.2
+LAPACK 3.12.1
+Locale: en_US.UTF-8
+Time zone: America/New_York
+jsonlite 2.0.0
+knitr 1.51
+rmarkdown 2.31
+htmltools 0.5.9
+The descriptive notebook rendered successfully; reference-dependent scoring remains untested on human data.
