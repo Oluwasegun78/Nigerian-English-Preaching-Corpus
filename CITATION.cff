@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this development repository if using its methods or software."
+title: "Nigerian English Preaching Corpus (NEPC): Development workflow"
+authors:
+  - family-names: Amoniyan
+    given-names: Oluwasegun Matthew
+version: 0.1.0-alpha
+type: software

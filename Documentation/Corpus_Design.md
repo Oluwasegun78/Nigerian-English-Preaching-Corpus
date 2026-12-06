@@ -1,0 +1,5 @@
+# Corpus design
+
+Target: five preachers, two themes, three eligible complete main sermons per theme per preacher. Love covers interpersonal care, affection, marriage, compassion and forgiveness; eschatology covers second coming, rapture, resurrection, final judgment and eternal destiny. Exclude primarily divine love, prosperity/open heavens and unrelated spiritual warfare from the balanced subset. Verify speaker, English speech, theme, original preaching date separately from upload date, and complete main sermon boundaries. Exclude preliminary worship, announcements and non-target speech. Do not select only keyword-rich passages. Screening windows are not definitive discourse units.
+
+Workflow: source collection and metadata → preliminary screening → eligibility and boundaries → ASR → complete manual correction against audio → definitive discourse annotation → MFA preparation and alignment QC → formant extraction → within-speaker normalization across conditions → statistical analysis. Consider lexical vowel composition, phonetic context, duration, style, recording and sermon dependence. No acoustic conclusions yet.

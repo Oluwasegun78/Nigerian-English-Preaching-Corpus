@@ -1,0 +1,2 @@
+PASS: Python syntax compilation; seven JSON inputs readable, matching recorded hashes/offset/duration, all unit timelines contiguous; actual blind template 20 blank units; manifest preview 0 approved; synthetic TXT/EAF exports identical; altered TXT time header rejected.
+NOT TESTED: R Markdown runtime (R unavailable), actual local audio hash (audio not uploaded), full ASR inference, ELAN desktop playback, real human reference export.

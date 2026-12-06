@@ -1,0 +1,23 @@
+field,definition
+sermon_id,Stable sermon identifier
+speaker,Preacher folder label
+theme,Proposed Love or Eschatology condition
+title,Source title
+source_path,Private archive-relative recording path
+output_path,Private extraction output path
+source_url,Source recording URL
+upload_date,"Upload date, not necessarily preaching date"
+preaching_date_candidate,Proposed original date
+date_evidence,Evidence for original date
+chapter_count,Source chapter count
+recording_duration,Original recording duration; confirm units in live manifest
+review_status,Eligibility review state
+start_sec,Main teaching start in source seconds
+end_sec,Main teaching end in source seconds
+omit_intervals_sec,Semicolon-separated start:end exclusions in source seconds
+approved,Overall inclusion approval
+speaker_verified,Target speaker verified
+english_verified,English eligibility verified
+theme_verified,Topic eligibility verified
+date_verified,Original preaching date verified
+notes,Review notes
